@@ -143,6 +143,19 @@ Der aktuelle Prototyp nutzt **Fedora**, **Paperless-ngx**, **Ollama / lokale Spr
 
 Dies ist eine Projektvorstellung, **noch keine Installationsanleitung**. Installationsvoraussetzungen, Quellcode-Struktur, Tests, Sicherheitskonzept und Lizenzinformationen sollen ergänzt werden, sobald ein veröffentlichbarer Stand vorliegt.
 
+## Mitmachen & Kontakt
+**EDGAR ist ein wachsendes Projekt – und Mitstreiter sind herzlich willkommen!**
+
+Die Idee hinter EDGAR ist eine intelligente, möglichst lokal betriebene Dokumentenverwaltung, die nicht nur archiviert, sondern mitdenkt und den Alltag erleichtert.
+
+Das Projekt befindet sich noch in der Entwicklung. Wer Interesse hat, eigene Ideen einbringen, Funktionen mitgestalten, bei der Entwicklung unterstützen oder einfach Feedback geben möchte, ist herzlich eingeladen.
+
+Dabei sind sowohl Entwickler als auch Menschen willkommen, die sich für intelligente Dokumentenverwaltung, lokale KI und benutzerfreundliche Software interessieren.
+
+**Austausch und Kontakt sind über GitHub Issues und Discussions möglich.**
+
+EDGAR soll nicht nur technisch leistungsfähig sein, sondern vor allem eines: im Alltag wirklich nützlich.
+
 ---
 
 *Screenshots: Entwicklungsstand Dezember 2026. Browserleisten entfernt; interne Adressen und private Informationen wurden ausgespart bzw. verdeckt. Beispielansichten und reale Funktionen sind nicht gleichbedeutend mit Produktionsreife.*
