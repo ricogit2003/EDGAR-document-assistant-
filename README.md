@@ -36,6 +36,18 @@ Dokumente können im Posteingang überprüft und nach dem Grund für offene Rüc
 
 ![EDGAR Posteingang mit Filter](docs/images/posteingang.webp)
 
+### Dokumente prüfen und bearbeiten
+
+EDGAR erklärt, warum ein Dokument überprüft werden muss. Fehlende Angaben lassen sich ergänzen, Dokumente mit Vorgängen verknüpfen und Aufgaben direkt anlegen. Der integrierte Chat unterstützt bei der Bearbeitung.
+
+![Dokumentenprüfung und Chat](docs/images/edgar-posteingang-detail.webp)
+
+### Infozentrum und Handlungsbedarf
+
+EDGAR unterscheidet Informationen von Dokumenten mit Handlungsbedarf. Zusammenfassungen lassen sich aufklappen, Informationen als gelesen markieren und bei Bedarf Aufgaben erstellen.
+
+![Infozentrum und Aktionen](docs/images/edgar-infozentrum-detail.webp)
+
 ### Kalender
 
 Ein integrierter Kalender zeigt Termine und bestätigte Fristen an. Eine CalDAV-Anbindung ist im Projekt vorgesehen beziehungsweise in Erprobung; Aufgaben bleiben in EDGAR selbst abhakbar.
