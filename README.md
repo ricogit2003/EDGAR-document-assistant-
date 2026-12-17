@@ -8,6 +8,20 @@
 
 Ein Brief wird gescannt, automatisch als Dokument übernommen, per OCR lesbar gemacht und ausgewertet. EDGAR soll ihn einem Thema oder laufenden Vorgang zuordnen und unterscheiden, ob eine Information lediglich archiviert werden kann oder etwas zu tun ist. Der Mensch behält die Kontrolle über unklare Zuordnungen, Entscheidungen und Fristen.
 
+## Mitmachen & Kontakt
+
+**EDGAR ist ein wachsendes Projekt – und Mitstreiter sind herzlich willkommen!**
+
+Die Idee hinter EDGAR ist eine intelligente, möglichst lokal betriebene Dokumentenverwaltung, die nicht nur archiviert, sondern mitdenkt und den Alltag erleichtert.
+
+Das Projekt befindet sich noch in der Entwicklung. Wer Interesse hat, eigene Ideen einbringen, Funktionen mitgestalten, bei der Entwicklung unterstützen oder einfach Feedback geben möchte, ist herzlich eingeladen.
+
+Dabei sind sowohl Entwickler als auch Menschen willkommen, die sich für intelligente Dokumentenverwaltung, lokale KI und benutzerfreundliche Software interessieren.
+
+**Austausch und Kontakt sind über GitHub Issues und Discussions möglich.**
+
+EDGAR soll nicht nur technisch leistungsfähig sein, sondern vor allem eines: im Alltag wirklich nützlich.
+
 **Geplanter Ablauf:**
 
 ```text
