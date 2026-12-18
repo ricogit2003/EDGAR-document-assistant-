@@ -2,11 +2,22 @@
 
 **EDGAR** ist ein privates, sich entwickelndes Projekt für die intelligente Bearbeitung von Papierpost und E-Mails. Ziel ist nicht bloß ein digitales Archiv: EDGAR soll Dokumente **erkennen, einordnen, miteinander verknüpfen** und bei Fristen, Vorgängen und nächsten Schritten unterstützen.
 
-> **Status: frühe Entwicklung / persönlicher Prototyp.** Die Screenshots zeigen einen laufenden Zwischenstand, keinen fertigen, allgemein installierbaren Dienst. Einige Funktionen sind vorbereitet, andere werden noch entwickelt und getestet.
+Das Projekt ist ursprünglich aus der Arbeit mit Paperless-ngx entstanden, das bis heute eine zentrale technische Grundlage von EDGAR bildet. Paperless-ngx übernimmt dabei wesentliche Aufgaben der Dokumentenverwaltung, insbesondere die Archivierung, Texterkennung (OCR) und Bereitstellung der Dokumente.
+
+Mit der Zeit entstand der Wunsch, auf dieser bewährten Grundlage aufzubauen und einen Schritt weiterzugehen: Dokumente nicht nur zu archivieren und wiederzufinden, sondern auch ihre Inhalte zu verstehen, Zusammenhänge zwischen verschiedenen Schreiben zu erkennen und daraus mögliche nächste Schritte abzuleiten.
+
+EDGAR ergänzt Paperless-ngx deshalb um eine eigene Benutzeroberfläche, KI-gestützte Auswertung und Funktionen zur Organisation persönlicher Angelegenheiten.
+
+> **Status: frühe Entwicklung / persönlicher Prototyp.**  Die Screenshots zeigen einen laufenden Zwischenstand, keinen fertigen, allgemein installierbaren Dienst. Einige Funktionen sind vorbereitet, andere werden noch entwickelt und getestet.
 
 ## Die Idee
 
-Ein Brief wird gescannt, automatisch als Dokument übernommen, per OCR lesbar gemacht und ausgewertet. EDGAR soll ihn einem Thema oder laufenden Vorgang zuordnen und unterscheiden, ob eine Information lediglich archiviert werden kann oder etwas zu tun ist. Der Mensch behält die Kontrolle über unklare Zuordnungen, Entscheidungen und Fristen.
+Ein Brief wird gescannt, automatisch als Dokument übernommen, per OCR lesbar gemacht und ausgewertet. EDGAR soll ihn einem Thema oder laufenden Vorgang zuordnen und unterscheiden, ob eine Information lediglich archiviert werden kann oder etwas zu tun ist.
+
+Dabei bleibt Paperless-ngx das zugrunde liegende Dokumentenarchiv, während EDGAR die Informationen miteinander verknüpft und für die weitere Bearbeitung nutzbar macht.
+
+Der Mensch behält die Kontrolle über unklare Zuordnungen, Entscheidungen und Fristen.
+
 
 ## Mitmachen & Kontakt
 
